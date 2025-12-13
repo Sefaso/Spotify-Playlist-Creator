@@ -7,7 +7,7 @@ This project was built as a hands‑on exercise in working with third‑party AP
 ---
 
 ## 🚀 Live Demo  
-**https://your-netlify-link-here.netlify.app**
+**https://sefasospotifyplaylistmaker.netlify.app/**
 
 ---
 
