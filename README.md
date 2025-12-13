@@ -56,27 +56,27 @@ npm start
 ## 🔑 Tech StackTech Stack
 
 To run this project locally, you need a Spotify Developer account.
-- **Go to https://developer.spotify.com/dashboard
-- **Create an app
-- **Add your redirect URI (example):
+- Go to https://developer.spotify.com/dashboard
+- Create an app
+- Add your redirect URI (example):
 http://localhost:3000
-- **Copy your Client ID
-- **Create a .env file in the project root
+- Copy your Client ID
+- Create a .env file in the project root
 REACT_APP_SPOTIFY_CLIENT_ID=your_client_id_here
 
 ---
 
-##🧠 What I Learned
+## 🧠 What I Learned
 
-- **How to authenticate users with Spotify using OAuth
-- **How to structure API calls cleanly without Redux
-- **Managing state with React Hooks
-- **Handling async flows like search → select → save
-- **Building a smooth UX around an external API
+- How to authenticate users with Spotify using OAuth
+- How to structure API calls cleanly without Redux
+- Managing state with React Hooks
+- Handling async flows like search → select → save
+- Building a smooth UX around an external API
 
 ---
 
-✅ Future Improvements
+## ✅ Future Improvements
 - Add loading skeletons
 - Add playlist cover image selection
 - Add dark/light theme toggle
@@ -84,7 +84,7 @@ REACT_APP_SPOTIFY_CLIENT_ID=your_client_id_here
 
 ---
 
-📄 License
+## 📄 License
 MIT License
 
 If you want, I can help you add:
