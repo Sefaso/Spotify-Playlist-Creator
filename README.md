@@ -3,6 +3,7 @@
 A React application that lets you search for tracks on Spotify, build a custom playlist, and save it directly to your Spotify account.
 
 This project was built as a hands‑on exercise in working with third‑party APIs, OAuth authentication, and clean component‑based architecture without Redux.
+**(Unfortunately, it has to be ran locally due to the now restrictive nature of Spotify's new API.)**
 
 ---
 
