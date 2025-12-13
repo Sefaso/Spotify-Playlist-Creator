@@ -1,70 +1,88 @@
-# Getting Started with Create React App
+# 🎧 Spotify Playlist Creator
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React application that lets you search for tracks on Spotify, build a custom playlist, and save it directly to your Spotify account.
 
-## Available Scripts
+This project was built as a hands‑on exercise in working with third‑party APIs, OAuth authentication, and clean component‑based architecture without Redux.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Live Demo  
+**https://your-netlify-link-here.netlify.app**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ✅ Features
 
-### `npm test`
+- 🔐 **Spotify OAuth login** (Implicit Grant Flow)  
+- 🔎 **Search for tracks** using the Spotify Web API  
+- ➕ **Add/remove songs** from a custom playlist  
+- ✏️ **Rename your playlist** before saving  
+- 💾 **Save playlist directly to your Spotify account**  
+- ⚛️ Built entirely with **React Hooks** (no Redux)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠️ Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **React** (Hooks, functional components)  
+- **Spotify Web API**  
+- **CSS** for styling  
+- **Netlify** for deployment  
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📦 Installation & Setup
 
-### `npm run eject`
+Clone the repo:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+git clone https://github.com/Sefaso/Spotify-Playlist-Creator.git
+cd Spotify-Playlist-Creator
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Install dependencies:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm install
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Start the development server:
 
-## Learn More
+```bash
+npm start
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+🔑 Tech StackTech Stack
+To run this project locally, you need a Spotify Developer account.
+- Go to https://developer.spotify.com/dashboard
+- Create an app
+- Add your redirect URI (example):
+http://localhost:3000
+- Copy your Client ID
+- Create a .env file in the project root
+REACT_APP_SPOTIFY_CLIENT_ID=your_client_id_here
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+🧠 What I Learned
+- How to authenticate users with Spotify using OAuth
+- How to structure API calls cleanly without Redux
+- Managing state with React Hooks
+- Handling async flows like search → select → save
+- Building a smooth UX around an external API
 
-### Code Splitting
+✅ Future Improvements
+- Add loading skeletons
+- Add playlist cover image selection
+- Add dark/light theme toggle
+- Improve mobile layout
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+📄 License
+MIT License
 
-### Analyzing the Bundle Size
+If you want, I can help you add:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- a screenshot section  
+- a GIF demo  
+- badges (React, Netlify, Spotify API)  
+- a more personal intro for recruiters  
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Just tell me what direction you want to take it.
