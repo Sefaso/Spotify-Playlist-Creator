@@ -1,6 +1,5 @@
-import React, {useState} from "react";
-import "./Playlist.css";
 import Tracklist from './Tracklist';
+import "./Playlist.css";
 
 function Playlist(props) {
   const nameEdition = (event) => {

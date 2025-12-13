@@ -1,13 +1,8 @@
-import React, {useState} from "react";
+import {useState} from "react";
 import "./SearchBar.css";
-import { click } from "@testing-library/user-event/dist/click";
 
 function SearchBar (props) {
   const [term, setTerm] = useState('');
-
-  // const submitTerm = (term) => {
-  //   props.toSearch(term);
-  // };
 
   const submitTerm = (term) => {
     props.toSearch(term);

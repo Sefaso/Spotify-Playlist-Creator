@@ -1,4 +1,4 @@
-import React, {useState} from "react";
+import React from "react";
 import "./Track.css";
 
 function Track (props) {
@@ -20,7 +20,7 @@ function Track (props) {
 
   return (
     <div className="Track">
-      <img src={props.track.image}/>
+      <img src={props.track.image} alt="Cover art"/>
       <div className="Track-information">
         {/* <h3><!-- track name will go here --></h3> */}
         <h3>{props.track.name}</h3><br/>
